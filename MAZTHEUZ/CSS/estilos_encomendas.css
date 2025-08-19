@@ -1,0 +1,23 @@
+table {
+
+width: 100%;
+margin-bottom: 2%;
+table-layout: fixed;
+
+}
+td, th{
+padding: 10px;
+margin: 0;
+border: 1px rgb(4, 0, 255);
+text-align: center;
+background-color: aliceblue;
+}
+th {
+font-weight: bold;
+background-color: blue;
+
+}
+
+.tede {
+
+}
